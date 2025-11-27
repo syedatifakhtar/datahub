@@ -1,0 +1,12 @@
+namespace com.mycompany.microservice
+
+@Aspect = {
+  "name": "microserviceProperties"
+}
+record MicroserviceProperties {
+  ownerTeam: string
+  version: string
+  endpoint: string
+  techStack: string
+  createdOn: long
+}

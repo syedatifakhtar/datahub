@@ -1,0 +1,9 @@
+namespace com.mycompany.microservice
+
+@Aspect = {
+  "name": "microserviceKey"
+}
+record MicroserviceKey {
+  name: string
+  env: string
+}

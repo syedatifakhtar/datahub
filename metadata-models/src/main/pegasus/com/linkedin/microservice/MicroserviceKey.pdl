@@ -1,0 +1,15 @@
+namespace com.linkedin.microservice
+
+@Aspect = {
+  "name": "microserviceKey"
+}
+record MicroserviceKey {
+  /**
+   * Unique name of the microservice
+   */
+  name: string
+  /**
+   * Environment (e.g., PROD, DEV)
+   */
+  env: string
+}
